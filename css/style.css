@@ -1,0 +1,224 @@
+:root {
+    --cor-fundo: #F2F6FC;
+    --cor-superficie: #F9FDFE;
+    --cor-primaria: #020D19;
+    --cor-texto-primario: #020D19;
+    --cor-texto-secundario: #020D19;
+    --cor-borda: #EFEFEF;
+    --cor-saida: #db3939;
+    --cor-confirm:#30dd20;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Google Sans Flex", "Segoe UI";
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto-primario);
+    line-height: 1.6;
+    padding: 32px;
+}
+
+.container, .login-container {
+    max-width: 800px;
+    margin: 80px;
+    background-color: var(--cor-superficie);
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+
+button[type="submit"], .btn-cadastrar, button, .button {
+    background-color: var(--cor-primaria);
+    color: #FFFFFF;
+    font-family: "Google Sans Flex";
+    border: none;
+    padding: 12px 12px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 150px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    align-self: center;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+button[type="submit"]:hover, .btn-cadastrar:hover, button:hover, .button:hover {
+    background-color: #EFEFEF;
+    color: var(--cor-texto-primario);
+}
+
+button[type="sair"], .btn-sair {
+    background-color: var(--cor-primaria);
+    color: var(--cor-fundo);
+    border: none;
+    padding: 12px 12px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 150px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    align-self: center;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+button[type="sair"]:hover, .btn-sair:hover {
+    background-color: var(--cor-saida);
+    color: var(--cor-fundo);
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.book-card {
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.book-card h3 {
+    color: var(--cor-primaria);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.book-card p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 6px;
+}
+
+.book-card button, .book-card, .book-card .button {
+    width: 100%;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+.login-link {
+    margin-top: 0px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    background-color: var(--cor-primaria);
+    color:var(--cor-superficie);
+
+}
+
+tr:nth-child(even) {
+    background-color: var(--cor-fundo);
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: var(--cor-superficie);
+    margin: 15% auto;
+    padding: 32px;
+    border: 1px solid var(--cor-borda);
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.close {
+    color: #AAA;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #000;
+}
