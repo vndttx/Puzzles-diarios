@@ -29,6 +29,7 @@ body {
     padding: 32px;
 }
 
+/* todas as paginas */
 .container, .login-container {
     max-width: 800px;
     align-items: center;
@@ -60,6 +61,8 @@ label {
     font-weight: bold;
 }
 
+/*campos de formularios*/
+
 .input, input{
     margin-bottom: 16px;
     text-align:justify;
@@ -80,6 +83,8 @@ select {
     font-size: 16px;
     outline: none;
 }
+
+/*botões de cadastro*/
 
 button[type="submit"], button, .button {
     background-color: var(--cor-primaria);
