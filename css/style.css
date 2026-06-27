@@ -23,14 +23,15 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    height: auto;
+    width: auto;
     line-height: 1.6;
     padding: 32px;
 }
 
 .container, .login-container {
     max-width: 800px;
-    margin: 80px;
+    align-items: center;
     background-color: var(--cor-superficie);
     padding: 32px;
     border-radius: 8px;
