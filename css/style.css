@@ -45,12 +45,9 @@ h1, h2 {
     margin-bottom: 24px;
 }
 
-form {
+form, .form-group {
     display: flex;
     flex-direction: column;
-}
-
-.form-group {
     margin-bottom: 8px;
     width: 100%;
 }
