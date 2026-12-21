@@ -1,15 +1,15 @@
 :root {
-    --cor-fundo: #F2F6FC;
-    --cor-superficie: #F9FDFE;
-    --cor-primaria: #020D19;
-    --cor-texto-primario: #020D19;
+    --cor-primaria: #F2F6FC;
+    --cor-secundaria: #020D19;
+    --cor-terciaria: #011222;
+    --cor-texto-primario: #F2F6FC;
     --cor-texto-secundario: #020D19;
-    --cor-borda: #EFEFEF;
+    --cor-hover: #100297;
 }
 
 body {
     font-family: "Google Sans Flex", "Segoe UI";
-    background-color: var(--cor-fundo);
+    background-color: var(--cor-secundaria);
     color: var(--cor-texto-primario);
     margin: 48px;
     display:grid;
@@ -26,9 +26,13 @@ body {
     width: 480px;
     justify-items:center;
     align-items:center;
-    background-color: var(--cor-superficie);
+    background-color: var(--cor-terciaria);
     padding: 32px;
-    border-radius: 8px;
+    border-radius: 14px;
+    border-style: groove;
+    border-right: var(--cor-secundaria);
+    border-top: var(--cor-secundaria);
+    border-width: 6px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
@@ -39,12 +43,10 @@ h1 {
 }
 
 button, .button {
-    background-color: var(--cor-primaria);
-    color: var(--cor-fundo);
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
     font-family: "Google Sans Flex";
-    border: none;
     padding: 12px 12px;
-    border-radius: 15px;
     font-size: 16px;
     min-width: 212px;
     max-width: auto;
@@ -54,10 +56,14 @@ button, .button {
     display: inline-table;
     justify-content: center;
     text-decoration: none;
-    transition: background-color 0.5s ease, color 0.5s ease;
+    border-radius: 18px;
+    border-style:groove;
+    border-collapse: separate;
+    transition: background-color 0.75s ease, color 0.75s ease;
 }
 
 button:hover, .button:hover {
-    background-color: var(--cor-borda);
-    color: var(--cor-texto-primario);
+    background-color: var(--cor-primaria);
+    transition: background-color 0.75s ease, color 0.75s ease;
+    color: var(--cor-texto-secundario);
 }
