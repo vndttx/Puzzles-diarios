@@ -5,22 +5,14 @@
     --cor-texto-primario: #020D19;
     --cor-texto-secundario: #020D19;
     --cor-borda: #EFEFEF;
-    --cor-saida: #db3939;
-    --cor-confirm:#30dd20;
-}
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
 }
 
 body {
     font-family: "Google Sans Flex", "Segoe UI";
     background-color: var(--cor-fundo);
     color: var(--cor-texto-primario);
-    margin: 0;
-    display: flex;
+    margin: 48px;
+    display:grid;
     justify-content: center;
     align-items: center;
     height: auto;
@@ -29,61 +21,24 @@ body {
     padding: 32px;
 }
 
-/* todas as paginas */
-.container, .login-container {
+.container {
     max-width: 800px;
-    align-items: center;
+    width: 480px;
+    justify-items:center;
+    align-items:center;
     background-color: var(--cor-superficie);
     padding: 32px;
     border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 }
 
-h1, h2 {
+h1 {
     color: var(--cor-primaria);
     margin-top: 24px;
     margin-bottom: 24px;
 }
 
-form, .form-group {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 8px;
-    width: 100%;
-}
-
-label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-/*campos de formularios*/
-
-.input, input{
-    margin-bottom: 16px;
-    text-align:justify;
-    font-family: "Google Sans Flex";
-    border-radius: 5px;
-    border-color: var(--cor-borda);
-    border-style:solid;
-    margin-top: 8px;
-    height: 40px;
-    width: 100%;
-}
-
-select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid var(--cor-borda);
-    border-radius: 5px;
-    font-size: 16px;
-    outline: none;
-}
-
-/*botões de cadastro*/
-
-button[type="submit"], button, .button {
+button, .button {
     background-color: var(--cor-primaria);
     color: var(--cor-fundo);
     font-family: "Google Sans Flex";
@@ -91,192 +46,18 @@ button[type="submit"], button, .button {
     padding: 12px 12px;
     border-radius: 15px;
     font-size: 16px;
-    width: 150px;
-    margin-top: 16px;
-    margin-bottom: 48px;
+    min-width: 212px;
+    max-width: auto;
+    margin-top: 14px;
+    margin-bottom: 14px;
     text-align: center;
-    display: inline;
+    display: inline-table;
     justify-content: center;
     text-decoration: none;
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
-button[type="submit"]:hover, button:hover, .button:hover {
+button:hover, .button:hover {
     background-color: var(--cor-borda);
     color: var(--cor-texto-primario);
-}
-
-button[type="cadastro"], .btn-cadastro {
-    background-color: var(--cor-primaria);
-    color: var(--cor-fundo);
-    font-family: "Google Sans Flex";
-    border: none;
-    padding: 12px 12px;
-    border-radius: 15px;
-    font-size: 16px;
-    cursor: pointer;
-    align-self: center;
-    width: 150px;
-    margin-top: 16px;
-    margin-bottom: 48px;
-    transition: background-color 0.5s ease, color 0.5s ease;
-}
-
-button[type="cadastro"]:hover, .btn-cadastro:hover {
-    background-color: var(--cor-confirm);
-    color: var(--cor-texto-primario);
-}
-
-.btn-retorno {
-    position: absolute;
-    top: 20px;
-    left: 20px;
-    text-decoration: none;
-    color: #333;
-    font-weight: bold;
-    display: flex;
-    align-items: center;
-    gap: 5px;
-}
-
-.btn-retorno:hover {
-    color: #007bff;
-}
-
-button[type="sair"], .btn-sair {
-    background-color: var(--cor-primaria);
-    color: var(--cor-fundo);
-    font-family: "Google Sans Flex";
-    border: none;
-    padding: 12px 12px;
-    border-radius: 15px;
-    font-size: 16px;
-    width: 150px;
-    margin-top: 16px;
-    margin-bottom: 48px;
-    text-decoration: none;
-    transition: background-color 0.5s ease, color 0.5s ease;
-}
-
-button[type="sair"]:hover, .btn-sair:hover {
-    background-color: var(--cor-saida);
-    color: var(--cor-fundo);
-}
-
-.book-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 24px;
-    margin-top: 24px;
-}
-
-.book-card {
-    background-color: var(--cor-superficie);
-    border: 1px solid var(--cor-borda);
-    border-radius: 8px;
-    padding: 20px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.book-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
-}
-
-.book-card h3 {
-    color: var(--cor-primaria);
-    font-size: 18px;
-    margin-bottom: 8px;
-}
-
-.book-card p {
-    font-size: 14px;
-    color: #555555;
-    margin-bottom: 6px;
-}
-
-.book-card button, .book-card, .book-card .button {
-    width: 100%;
-    margin-top: 16px;
-    margin-bottom: 0;
-}
-
-.login-link {
-    margin-top: 0px;
-    text-align: center;
-}
-
-table {
-    width: 100%;
-    font-weight: normal;
-    border-radius: 150px;
-    border-collapse: collapse;
-    margin-top: 24px;
-    margin-bottom: 12px;
-}
-
-th {
-    text-align: left;
-    margin-top: 24px;
-    padding: 12px;
-    font-size: 15px;
-    font-weight: bold;
-    text-align: center;
-    background-color: var(--cor-primaria);
-    color:var(--cor-superficie);
-}
-
-td {
-    text-align: left;
-    padding: 12px;
-    font-size: 14px;
-    font-weight: normal;
-    text-align: center;
-    background-color: var(--cor-fundo);
-    color:var(--cor-primaria);
-}
-
-
-tr, tr:nth-child(even) {
-    margin-top: 24px;
-    background-color: var(--cor-fundo);
-}
-
-
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    overflow: auto;
-    background-color: rgba(0, 0, 0, 0.4);
-}
-
-.modal-content {
-    background-color: var(--cor-superficie);
-    margin: 15% auto;
-    padding: 32px;
-    border: 1px solid var(--cor-borda);
-    width: 80%;
-    max-width: 500px;
-    border-radius: 8px;
-}
-
-.close {
-    color: #AAA;
-    float: right;
-    font-size: 28px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.close:hover {
-    color: #000;
 }
