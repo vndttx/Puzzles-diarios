@@ -22,13 +22,13 @@ body {
 }
 
 .container {
-    max-width: 800px;
-    width: 480px;
+    min-width: 360px;
+    width: auto;
     justify-items:center;
     align-items:center;
     background-color: var(--cor-terciaria);
     padding: 32px;
-    border-radius: 14px;
+    border-radius: 16px;
     border-style: groove;
     border-right: var(--cor-secundaria);
     border-top: var(--cor-secundaria);
@@ -48,10 +48,10 @@ button, .button {
     font-family: "Google Sans Flex";
     padding: 12px 12px;
     font-size: 16px;
-    min-width: 212px;
+    min-width: 148px;
     max-width: auto;
-    margin-top: 14px;
-    margin-bottom: 14px;
+    margin-top: 16px;
+    margin-bottom: 16px;
     text-align: center;
     display: inline-table;
     justify-content: center;
